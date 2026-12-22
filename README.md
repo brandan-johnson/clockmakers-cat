@@ -15,7 +15,10 @@ Locked in a clockmaker's study with an orange cat, you chain three locks before 
 3. The fuse powers the door keypad; counting gold, teal, rose and violet book spines
    (3, 1, 4, 2) gives the final code.
 
-Mouse to inspect and use items; H for a hint, R to restart, Esc to close, digits on the keypad.
+## How to play
+
+Click around the clockmaker's study to inspect objects and use what you find, following the clues from one lock to the next. Solve all three chained locks — the desk dial, the cabinet, and the door keypad — to escape before dawn. Press H for a hint, R to restart, Esc to close a close-up, and type digits on the keypad.
+
 All art and sound are generated in code — no assets, no network.
 
 Run locally: `node serve.ts`, then open http://localhost:8080.
